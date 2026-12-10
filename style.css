@@ -1,0 +1,22 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background: #eee;
+}
+
+.product {
+  background: white;
+  display: inline-block;
+  width: 200px;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+a {
+  display: block;
+  background: gold;
+  color: black;
+  padding: 10px;
+  text-decoration: none;
+}
